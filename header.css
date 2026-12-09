@@ -56,7 +56,7 @@ header {
     transform-style: preserve-3d;
     transform: rotateX(var(--rx)) rotateZ(var(--rz));
     font-family: "Asta Sans", "Inter", sans-serif;
-    font-weight: 300;
+    font-weight: 400;
     white-space: nowrap;
 }
 
