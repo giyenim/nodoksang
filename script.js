@@ -52,3 +52,13 @@ if (ball && label) {
   window.addEventListener('load', updateWipe);
   updateWipe();
 }
+
+// 본문의 책 네모를 누르면 data-show-pile과 같은 이름(data-pile)의 헤더 책 더미만 보이게 함
+document.querySelectorAll('[data-show-pile]').forEach((book) => {
+  book.addEventListener('click', () => {
+    const name = book.dataset.showPile;
+    document.querySelectorAll('.header-pile').forEach((pile) => {
+      pile.hidden = pile.dataset.pile !== name;
+    });
+  });
+});
