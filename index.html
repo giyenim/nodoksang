@@ -6,868 +6,946 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>노벨 독자를 위한 웹사이트</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="header.css">
 </head>
 
 <body>
-  <article class="block">
-    <p class="site">시작은 아마도.</p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      나는 현대 작가의 책을 좀 읽어야 할 것 같아.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      그럼 노벨상 수상 작가를 읽는 독서모임을 만들어.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      좋은 생각이야.
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">노벨독자상이란 이름.</p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      모임 이름은 뭘로 할까?
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      나 이름 잘 지어. 잠깐만 기다려 봐.
-    </p>
-  </article>
-  <article class="block">
-    <p class="description">그래서 노벨독자상은 무슨 의미로 지었나?</p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      노벨문학상 읽는 독자들이니까 노벨독자상! 셀프 시상st.
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">책은 이렇게 선정했다.</p>
-    <p class="description">
-      2025년부터 한 달에 한 해씩 거슬러 올라가며, 그 해 노벨문학상 수상 작가의 대표작으로 독서모임을 진행한다.
-      대표작은 매번 고르기 귀찮아 처음에는 나무위키를 기준으로 정했다. 후에 나무위키는 너무
-      짜친다는
-      의견이 있어 한 트위터 유저가 정리한 목록으로 기준을 바꿨다. 나무위키나 트위터나 거기서 거기 아닌가 싶지만.
-    </p>
+  <header>
+    <!-- 책 더미: 원하는 위치에 이 블록을 그대로 넣으세요.
+     위쪽 책이 아래 책을 가리도록 맨 아래 책(11월)부터 적습니다.
+     크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다. -->
+    <div class="header-pile" style="--w:280px">
+      <div class="header-pile__slot" style="--x:-0.2444;--y:0.2861">
+        <div class="header-book" style="--rx:60deg;--rz:12deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>11월<br>2026<br>앤 카슨</p>
+            <p>Anne Carson<br>캐나다</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">에로스, 달콤씁쓸한</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.0306;--y:0.1472">
+        <div class="header-book" style="--rx:60deg;--rz:-6deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>10월<br>2014<br>파트릭 모디아노</p>
+            <p>Patrick Modiano<br>프랑스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">어두운 상점들의 거리</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.2250;--y:-0.0194">
+        <div class="header-book" style="--rx:63deg;--rz:-19deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>9월<br>2015<br>스베틀라나 알렉시예비치</p>
+            <p>Светлана Алексиевич<br>벨라루스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">전쟁은 여자의 얼굴을 하지 않았다</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.0306;--y:-0.1861">
+        <div class="header-book" style="--rx:57deg;--rz:12deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>8월<br>2019<br>페터 한트케</p>
+            <p>Peter Handke<br>오스트리아</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">관객모독</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.1944;--y:-0.3389">
+        <div class="header-book" style="--rx:60deg;--rz:-19deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>7월<br>2018<br>올가 토카르추크</p>
+            <p>Olga Tokarczuk<br>폴란드</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">방랑자들</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="block">
+      <p class="site">시작은 아마도.</p>
+    </article>
     <article class="block">
       <p class="character">계영</p>
       <p class="dialogue">
-        책은 매번 투표하기 귀찮으니까 그냥 나무위키 기준으로 할게요.
+        나는 현대 작가의 책을 좀 읽어야 할 것 같아.
       </p>
     </article>
     <article class="block">
       <p class="character">은현</p>
       <p class="dialogue">
-        갑자기 격이 확 떨어지네.
+        그럼 노벨상 수상 작가를 읽는 독서모임을 만들어.
       </p>
     </article>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">누가 가장 열심히 했을까.</p>
-    <p class="description">
-      모두가 책을 완독한 달이 있었을까? 8명이 전부 참석한 모임도 두 번뿐이다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="description">
-      9번 참석, 8권 완독. 내가 꼴찌인가?
-    </p>
-    <p class="dialogue">
-      완독 못해도 이 모임에서 책 이야기를 듣는 건 너무 좋았어ㅎ
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="description">
-      12번 참석, 15권 완독. 유일한 만점(?)자.
-    </p>
-    <p class="dialogue">
-      난 이 모임이 정말 좋아.
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">평소 독서 취향.</p>
-    <p class="description">
-      노벨독자상은 문학적인 텍스트가 아니면 읽지 않겠다는 모임장의 고집으로 만들어졌다. 1년 동안 강제로 세계문학만 읽은 모임원들의 실제 취향은 어떠할까. 불만을 토로할 기회를 드린다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      문학은 읽지 않는다.<br>
-      문학적인 텍스트를 읽겠다는 강박으로 지나간 1년… 나, 문학 좋아하네?
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      문학은 가장 사치스럽고 고차원적인 텍스트라고 생각한다. 문학 최고.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      1년 동안 문학만 읽어서 그런가. 요즘은 문학이 재밌다.
-    </p>
-  </article>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      혼자서는 진짜 안 읽게 되는데(뭔가 오래된 글이니 한 번에 와닿지 않아서 시작을 안 하게 되는), 독서모임이라는 강제성을 가지고 읽으니 이보다 오래 남는 책들이 없다. 고전이 고전인데는 이유가 있는 것.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      혼자서는 계속 이어갈 의지가 없어 아쉽다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      감사합니다.<br>
-      앞으로도 문학 많이 사랑해 주세요.
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">가장 좋았던 책은.</p>
-    <p class="description">
-      세상에 줄 세우기만큼 단순하고 재밌는 것도 없다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      top 3 안의 순위 없이,<br>
-      『아침 그리고 저녁』, 『야생 붓꽃』, 『전쟁은 여자의 얼굴을 하지 않았다』.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      취향은 『아침 그리고 저녁』, 오래 가는 인상은 『사탄 탱고』.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      한강 짱.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      순수 재미로 『관객모독』이 1등.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      한 줄기의 희망조차 없는 소설 좋아합니다.<br>
-      『사탄 탱고』, 『채식주의자』 좋아요.
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">딱히 기억에 남는 일.</p>
-    <p class="description">
-      특별한 것도 아니고, 딱히 말할 것도 아닌, 그 사이에 기억 남는 일.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      난 앤 카슨 맞춤.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      맞히다 아님? (윗분에게)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      자주 빠져서 그런가 되게 간만에 보는 것 같아.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      문을 열면 돌아서며 반기는 먼저 도착한 얼굴들.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      처음 이 모임을 결성하게 되었을 때. 세 명이 좋다던 계영을 무시하고 판을 키웠더랬지.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      언제인지는 기억 안 나지만 김밥과 티라미수가 맛있었어요.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      그냥 매번 책을 두고 좋았다, 싫었다 서로 솔직하게 의견을 나누던 게 오래 기억에 남을 듯!
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      나는 밤에 갔던 한강이 가장 기억에 남아 :)<br>
-      우리 내년에도 다시 가자-!
-    </p>
-  </article>
-  <hr>
-  <article class="block">
-    <p class="site">2025 to 2026.</p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 130; --h: 213; --scale: 2px">
-      <p class="title">사탄탱고</p>
-      <p class="title">Sátántangó</p>
-      <p class="info">
-        크러스너호르커이 라슬로<br>
-        조원규<br>
-        알마<br>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        좋은 생각이야.
       </p>
-      <p class="first-line">
-        어느 시월의 아침 끝없이 내릴 가을비의 첫 방울이 마을 서쪽의 갈라지고 소금기 먹을 땅으로 떨어질 즈음(이제 첫 서리가 내릴 때까지는 온통 악취 나는 진흙 바다가 펼쳐져 들길로 다니기도, 도시로
-        가기도 어려울 터이다), 후터키는 종소리에 잠에서 깨어났다.
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">노벨독자상이란 이름.</p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        모임 이름은 뭘로 할까?
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『사탄탱고』는 1980년대 헝가리의 해체된 집단농장을 배경으로 한다. 끊임없이 이어지는 만연체와 문단을 구분하지 않는 장황한 서술 방식은 이야기가 진행되는 듯하면서도 결국 제자리로 돌아오는 인물들의 삶과
-      닮아 있다. 앞으로 나아가지도, 그렇다고 완전히 멈추지도 못하는 흐름 속에서 남겨진 이들의 절망과 무력감이 드러난다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      모두가 자신의 불행을 외부의 탓으로 돌리는 가운데, 가장 유약하다고 여겨졌던 에슈티케만이 반성을 택했다는 사실이 오래도록 기억에 남는다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      희망이 없다는 사실을 샅샅이 살피는 몸짓이 이상하게 희망적이다. 추악한 것 같기도 아름다운 것 같기도 신성한 것 같기도 무정한 것 같기도… 어쩌면 그 모든 게 같은 말일지도 모른다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      끝을 알 수 없는 암울함이 이야기를 뒤덮어 가는데 이상하리만치 자연스럽게 느껴진다는 사실이 무섭다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 145; --h: 210; --scale: 2px">
-      <p class="title">소년이 온다</p>
-      <p class="info">
-        한강<br>
-        창비<br>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        나 이름 잘 지어. 잠깐만 기다려 봐.
       </p>
-      <p class="first-line">
-        비가 올 것 같아.
+    </article>
+    <article class="block">
+      <p class="description">그래서 노벨독자상은 무슨 의미로 지었나?</p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        노벨문학상 읽는 독자들이니까 노벨독자상! 셀프 시상st.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『소년이 온다』는 국가의 폭력이 개인의 삶에 남긴 지독한 상흔을 정면으로 마주하게 하는 작품이다. 1980년 5월의 광주에 존재했던 열다섯 살 소년 동호를 시작으로, 잔혹한 학살의 한가운데서 죽어가고 또
-      살아남은 이들의 이야기를 담았다. 인간의 존엄성이 훼손되는 순간이 얼마나 고통스러운지, 그럼에도 인간답게 살기 위해 우리가 무엇을 기억해야 하는지 깨닫는 데는 이 책 한 권으로 충분하다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      80년 5월의 광주를 이렇게 선명하고 잔혹하게 담아낼 수 있는 소설은 이번 생에선 다시 보기 힘들지 않을까.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      글은 역사를 쓰는 일일지, 한낱 시간을 기록하는 일일지. 당신은 어디에 닿고 싶어서 계속 그날들을 되살리나요.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      시공간을 넘어 그들의 고통을 감히 이해한다고 말할 수는 없지만, 그럼에도 함께 짊어지고 싶게 만드는 이야기였어.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 128; --h: 194; --scale: 2px">
-      <p class="title">채식주의자</p>
-      <p class="info">
-        한강<br>
-        창비<br>
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">책은 이렇게 선정했다.</p>
+      <p class="description">
+        2025년부터 한 달에 한 해씩 거슬러 올라가며, 그 해 노벨문학상 수상 작가의 대표작으로 독서모임을 진행한다.
+        대표작은 매번 고르기 귀찮아 처음에는 나무위키를 기준으로 정했다. 후에 나무위키는 너무
+        짜친다는
+        의견이 있어 한 트위터 유저가 정리한 목록으로 기준을 바꿨다. 나무위키나 트위터나 거기서 거기 아닌가 싶지만.
       </p>
-      <p class="first-line">
-        아내가 채식을 시작하기 전까지 나는 그녀가 특별한 사람이라고 생각한 적이 없었다.
+      <article class="block">
+        <p class="character">계영</p>
+        <p class="dialogue">
+          책은 매번 투표하기 귀찮으니까 그냥 나무위키 기준으로 할게요.
+        </p>
+      </article>
+      <article class="block">
+        <p class="character">은현</p>
+        <p class="dialogue">
+          갑자기 격이 확 떨어지네.
+        </p>
+      </article>
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">누가 가장 열심히 했을까.</p>
+      <p class="description">
+        모두가 책을 완독한 달이 있었을까? 8명이 전부 참석한 모임도 두 번뿐이다.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『채식주의자』는 「채식주의자」, 「몽고반점」, 「나무 불꽃」 세 편의 이야기가 연결된 연작 소설이다. 중심 인물인 영혜가 갑작스럽게 육식을 거부하면서 시작되는 사건들을 그려낸다. 지극히 사소해 보이는
-      선택이
-      끝없는 갈등과 충돌로 이어지는 이야기를 따라가다 보면 전형성에서 벗어난 존재를 향한 세계의 폭력성을 엿볼 수 있다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      제발 영혜 좀 그만 괴롭혀!
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      여자는 이해받고 싶지 않다. 여자는 공감을 원하지 않는다. 여자가 원하는 것은 '나'로 존재하는 것이다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      아름다운 문장으로 폭력과 욕망의 불편한 경계를 그려내며, 한 인간을 그 존재 자체로 존중한다는 것이 무엇인지 질문하게 했던 이야기.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 127; --h: 196; --scale: 2px">
-      <p class="title">3부작</p>
-      <p class="title">Trilogien</p>
-      <p class="info">
-        욘 포세<br>
-        홍재웅<br>
-        새움<br>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="description">
+        9번 참석, 8권 완독. 내가 꼴찌인가?
       </p>
-      <p class="first-line">
-        아슬레와 알리다는 벼리빈의 거리들을 배회하고 있었는데, 아슬레는 그들이 가진 모든 물건을 담은 보따리 두 개를 어깨에 메고 손에는 아버지 시그발에게서 물려받은 바이올린이 든 가방을 쥐고, 알리다는
-        음식이 든 그물자루를 들고서, 그들은 이제껏 몇 시간이나 벼리빈의 거리들을 돌아다니며 머물 곳을 찾으려 했다, (중략)
+      <p class="dialogue">
+        완독 못해도 이 모임에서 책 이야기를 듣는 건 너무 좋았어ㅎ
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      「잠 못 드는 사람들」과 「올라브의 꿈」, 「해질 무렵」 세 편의 중편으로 구성된 연작 소설 『3부작』은 아슬레와 알리다, 두 연인을 주인공으로 한다. 글에 마침표가 없고 쉼표와 반복으로 리듬을 만든다.
-      욘 포세는 이야기를 만들기보다는 들리는 이야기를 쓴다고 말하기도 했다. "캐릭터는 이미 어떤 세계에 속해 살고 있고 나는 그쪽으로 귀를 기울일 뿐이다." 『3부작』 역시 사랑하는 연인을 주인공으로 한,
-      삶에 관한 이야기다. 이미 어떤 세계에 속해 살고 또 죽는 이들의 목소리가 윙윙거리는 소설이다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      안타까운 사랑 이야기를 애틋해하지 않는 방법? 모름. 현실감과 신비감이 본 적 없는 방식으로 뒤엉켜 있어서 더 아름다웠다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      처음 보는 문장 형식 때문에 의미 있는 독서였고 몰입했지만, 주인공들의 사랑은 조금 비현실적으로 느껴져서 완전히 공감하진 못했던..
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      축축해.. 불쾌해.. 근데 책을 덮진 못하겠다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 128; --h: 188; --scale: 2px">
-      <p class="title">아침 그리고 저녁</p>
-      <p class="title">Morgon og kveld</p>
-      <p class="info">
-        욘 포세<br>
-        박경희<br>
-        문학동네<br>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="description">
+        12번 참석, 15권 완독. 유일한 만점(?)자.
       </p>
-      <p class="first-line">
-        더운물 더요 올라이, 늙은 산파 안나가 말한다
+      <p class="dialogue">
+        난 이 모임이 정말 좋아.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      (채원. 200자 내외 책소개. 스비 입학지원서 느낌?)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      (짧은 평을 써 주세요)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      읽을 당시에는 그 정도로 인상적이진 않았지만 문득문득 생각나는 책. 이유 모를 만족감이 느껴져 좋다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      올해 읽은 책 중 가장 여운이 따뜻이 남았던 책이었다. 흐름을 따라가다 보면 나의 부모 그리고 나의 노년을 동시에 생각해 보게 된다. 나이를 먹어 가며 중간중간 다시 꺼내 읽고 싶은 책.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
-      <p class="title">단순한 열정</p>
-      <p class="title">Passion simple</p>
-      <p class="info">
-        아니 에르노<br>
-        최정수<br>
-        문학동네<br>
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">평소 독서 취향.</p>
+      <p class="description">
+        노벨독자상은 문학적인 텍스트가 아니면 읽지 않겠다는 모임장의 고집으로 만들어졌다. 1년 동안 강제로 세계문학만 읽은 모임원들의 실제 취향은 어떠할까. 불만을 토로할 기회를 드린다.
       </p>
-      <p class="first-line">
-        첫 문장.
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        문학은 읽지 않는다.<br>
+        문학적인 텍스트를 읽겠다는 강박으로 지나간 1년… 나, 문학 좋아하네?
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『단순한 열정』은 하나의 감정에 사로잡힌 인간의 모습을 가장 솔직하게 들여다보는 작품이다. 연하의 외국인 유부남과 사랑에 빠진 작가는 기다림과 설렘, 질투와 불안으로 가득했던 자신의 일상을 냉정하게
-      관찰하고 기록한다. 도덕적 판단을 내려놓고 강렬한 감정을 담담한 문장으로 풀어내는 작가의 글쓰기를 따라가다 보면, 어느새 한 개인의 열정은 누구나 공감할 수 있는 보편적인 감정이 된다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      "어느 날 밤, 에이즈 검사를 해봐야겠다는 생각이 들었다. 그 사람이 내게 그거라도 남겨놓았는지 모르잖아." 미친 문장.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      길티 플레저 끝판왕. 현실에서 일어난다고 생각하면 어질어질하지만 멈출 수 없는 도파민 유발제.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      책이어서인지, 작가의 역량 덕인지 건강하게 맛본 자극성. 맛있게 읽고 갑니다 -
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 128; --h: 188; --scale: 2px">
-      <p class="title">집착</p>
-      <p class="title">L'Occupation</p>
-      <p class="info">
-        아니 에르노<br>
-        정혜용<br>
-        문학동네<br>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        문학은 가장 사치스럽고 고차원적인 텍스트라고 생각한다. 문학 최고.
       </p>
-      <p class="first-line">
-        나는 늘 내가 쓴 글이 출간될 때쯤이면 내가 이 세상에 존재하지 않을 것처럼 글을 쓰고 싶어했다.
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        1년 동안 문학만 읽어서 그런가. 요즘은 문학이 재밌다.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『집착』 속 아니 에르노는 질투라는 감정을 놀라울 만큼 솔직하고 구체적으로 써 내려간다. 그 생생한 고백을 읽다 보면 이것이 소설인지 산문인지 모호해지는 순간이 찾아온다. 날것 그대로의 감정과 적나라한
-      묘사에 당황하는 독자도 있겠지만, 누군가의 삶을 들여다보며 자신의 마음을 돌아보기에는 이토록 솔직한 글이 더없이 좋을지도 모른다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      나는 이만큼 솔직하게 밑바닥을 드러낼 수 있을까. 그녀의 글은 나를 날카롭게 찌르며 파고든다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      솔직함이 무기인 여자는 노벨상을 받는다. 진짜와 가짜가 교묘한 작품.<br>
-      그리고 이 여자야 정신을 좀 차리시길 바랍니다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      진실은 어디에서 생겨납니까? 진실은 집착, 그러니까 집착하는 환상에서 생겨납니다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
-      <p class="title">낙원</p>
-      <p class="title">Paradise</p>
-      <p class="info">
-        압둘라자크 구르나<br>
-        왕은철<br>
-        문학동네<br>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        혼자서는 진짜 안 읽게 되는데(뭔가 오래된 글이니 한 번에 와닿지 않아서 시작을 안 하게 되는), 독서모임이라는 강제성을 가지고 읽으니 이보다 오래 남는 책들이 없다. 고전이 고전인데는 이유가 있는
+        것.
       </p>
-      <p class="first-line">
-        소년 먼저. 그의 이름은 유수프였다.
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        혼자서는 계속 이어갈 의지가 없어 아쉽다.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      우리에게 허용된 낙원은 존재하는가.<br>
-      『낙원』은 제1차 세계대전 직전의 동아프리카를 배경으로, 아버지의 빚 때문에 부유한 상인에게 맡겨진 어린 소년 유수프를 중심으로 진행된다. 길을 떠나 낯선 환경과 사람들 속에서 세계를 알아가는 그의 시선과
-      유럽 식민주의의 확장, 그리고 다가오는 전쟁의 그림자가 겹쳐진다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      구전처럼 전해지는 듯한 문장들. 제3세계의 텍스트를 더 읽고 싶어졌다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      국가가 아니라 부족과 종교가 묶어주는 공동체, 동아프리카를 만날 수 있었던 이야기.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      나의 무지와 세계가 가려놓은 이야기를 다 들춰볼 수 있다면 얼마나 좋을까?
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 137; --h: 210; --scale: 2px">
-      <p class="title">야생 붓꽃</p>
-      <p class="title">The Wild Iris</p>
-      <p class="info">
-        루이즈 글릭<br>
-        정은귀<br>
-        시공사<br>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        감사합니다.<br>
+        앞으로도 문학 많이 사랑해 주세요.
       </p>
-      <p class="first-line">
-        내 고통의 끝자락에<br>
-        문이 하나 있었어.
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">가장 좋았던 책은.</p>
+      <p class="description">
+        세상에 줄 세우기만큼 단순하고 재밌는 것도 없다.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      자연의 풍경을 섬세하게 포착하던 에밀리 디킨슨, 자연을 깊이 관찰하며 그 안에서 인간의 삶을 성찰하던 메리 올리버. 두 시인의 시와 나란히 놓고 읽으면 루이즈 글릭의 시가 더욱 특별하게 다가온다. 글릭은
-      자연 그 자체가 되어 탄생과 죽음, 인간과 신을 이야기하며 읽는 이의 영혼을 깊이 끌어당긴다. 자연의 순환을 보여주며, 살아간다는 것은 어떤 의미인지 되묻게 한다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      서정시의 정석이란 이런 것일까. 노벨문학상이 주목한 글릭만의 'unmistakable poetic voice'를 실감하게 하는 시집이다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      여름 시작 바로 앞에서 읽어 좋았다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      이 시집을 읽으면서 떠올릴 장면들이 있다는 게 좋았다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 132; --h: 225; --scale: 2px">
-      <p class="title">관객모독</p>
-      <p class="title">Publikumsbeschimpfung</p>
-      <p class="info">
-        페터 한트케<br>
-        윤용호<br>
-        민음사<br>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        top 3 안의 순위 없이,<br>
+        『아침 그리고 저녁』, 『야생 붓꽃』, 『전쟁은 여자의 얼굴을 하지 않았다』.
       </p>
-      <p class="first-line">
-        배우를 위한 규칙들<br>
-        가톨릭 성당에서 신부와 신자들이 번갈아 올리는 기도를 귀 기울여 들을 것.
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        취향은 『아침 그리고 저녁』, 오래 가는 인상은 『사탄 탱고』.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『관객모독』 은 문제적 작가의 문제적 작품이다. 기성 문학계에 독설을 뱉으며 등장한 오스트리아 극작가 페터 한트케는 세르비아의 독재자이자 학살자를 옹호해 논란을 불러일으켰고 『관객모독』
-      역시 제목 그대로 관객들을 모독하며 욕설을 퍼붓는 충격적인 작품이다. 새롭다는 것이 곧 위대하다는 뜻은 아니지만, 『관객모독』에는 확실히 독보적인 점이 있다. 의미와 단절된 단어를 다루는 방식,
-      낯선 형식에서 전해지는 메시지, 문학에는 필수적이지만 그 재료가 생경한 리듬 같은 것들.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      아주 호된 기쁨. 책에 상처받고 싶어 하는 분들 이해하시죠?
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      굳이 말을 해서 숨이 막히는 문장들.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      나는 이 연극에서 관객이었다. 모독을 느꼈다는 의미이다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 132; --h: 225; --scale: 2px">
-      <p class="title">방랑자들</p>
-      <p class="title">Bieguni</p>
-      <p class="info">
-        올가 토카르추크<br>
-        최성은<br>
-        민음사<br>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        한강 짱.
       </p>
-      <p class="first-line">
-        나는 서너 살이다.
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        순수 재미로 『관객모독』이 1등.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      인생 살다보면 한번쯤은 만날 것 같은 인물들의 연속.<br>
-      이것이 드라마라면 조연들만이 출연하는 세상.<br>
-      올가는 사람 사이의 경계를 넘나들며 방랑하는 문체로 기어코 나무가 아닌 숲을, 별이 아닌 별자리를 그린다. 소설 속 등장인물들은 모두 각기 다른 캐릭터와 사연을 가졌지만 절묘하게도 하나의 방향을 가지고
-      있다. 그것은 박제일까 방랑일까?
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      어쨌든 나는 지긋지긋한 인간들 틈에 사는 지겨운 인간. 그래도 멀리서 보면 사자자리!
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      책 속을 이리저리, 마음껏 활보할 수 있도록 잘 짜인 미로 혹은 맵. 방랑은 역시 즐거워.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      끝없이 방랑하라는데 난 박제된 표본도 나쁘지 않다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 127; --h: 188; --scale: 2px">
-      <p class="title">남아 있는 나날</p>
-      <p class="title">The Remains of the Day</p>
-      <p class="info">
-        가즈오 이시구로<br>
-        송은경<br>
-        민음사<br>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        한 줄기의 희망조차 없는 소설 좋아합니다.<br>
+        『사탄 탱고』, 『채식주의자』 좋아요.
       </p>
-      <p class="first-line">
-        첫 문장.
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">딱히 기억에 남는 일.</p>
+      <p class="description">
+        특별한 것도 아니고, 딱히 말할 것도 아닌, 그 사이에 기억 남는 일.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      『남아 있는 나날』은 평생을 집사로 살아온 스티븐스가 생애 첫 여행을 떠나는 이야기다. 길 위의 풍경 사이로 사랑하는 여인과 아버지, 그리고 30년 넘게 모셔 온 달링턴 경에 대한 회상이 교차되며 이야기가
-      진행된다. 그가 '위대한 집사'에 대한 신념을 말할 때마다, 그 신념을 지키는 동안 무엇을 놓쳤는지 자꾸 생각하게 된다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">유라</p>
-    <p class="dialogue">
-      나에게 뭐가 중요한지 계속 돌아보고, 그리고 언제나 바뀔 수 있다는 것을 잊지 말자.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      품위는 누가 결정하는 것인가. 행동은 누가 하는 것인가. 어딘가 자유로움이 그리워진다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      지금까지도 그래 왔지만 앞으로는 더 마음 가는 대로 솔직하게 살아야지.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 155; --h: 225; --scale: 2px">
-      <p class="title">전쟁은 여자의 얼굴을 하지 않았다</p>
-      <p class="title">У войны не женское лицо</p>
-      <p class="info">
-        스베틀라나 알렉시예비치<br>
-        박은정<br>
-        문학동네<br>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        난 앤 카슨 맞춤.
       </p>
-      <p class="first-line">
-        나는 전쟁에 대한 책을 쓰고 있다……
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        맞히다 아님? (윗분에게)
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      전쟁에 참여한 여성들의 목소리를 엮은 전쟁문학. 제2차 세계대전에는 백만이 넘는 여성들이 참전했지만 그 누구도 궁금해하거나, 기억하지도 않던 이들의 이야기를 한 권으로 엮어냈다. 전쟁 이전과 이후 여자의
-      삶은 어떻게 바뀌었을까? 그곳에서 여자가 본 것들은 무엇이었나?
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      때로는 숲보다 나무의 옹이를 보아야 한다. 그 흔적은 숲보다 오래갈 것이다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">채원</p>
-    <p class="dialogue">
-      낱낱의 사람, 낱낱의 감정, 낱낱의 이야기를 들어야 할 필요는 분명히 있다.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">수현</p>
-    <p class="dialogue">
-      전쟁 앞에 성별 따위는 없다. 그날의 참상을 말하는 데 남성이라는 자격은 필요 없다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
-      <p class="title">어두운 상점들의 거리</p>
-      <p class="title">Rue des Boutiques Obscures</p>
-      <p class="info">
-        파트릭 모디아노<br>
-        김화영<br>
-        문학동네<br>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        자주 빠져서 그런가 되게 간만에 보는 것 같아.
       </p>
-      <p class="first-line">
-        나는 아무것도 아니다.
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        문을 열면 돌아서며 반기는 먼저 도착한 얼굴들.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      (계영. 200자 내외 책소개. 스비 입학지원서 느낌?)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      (짧은 평을 써 주세요)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">가현</p>
-    <p class="dialogue">
-      기억 없는 내가 계속 살아가기 위해서 필요한 것과 그런 내가 여전히 나로 존재할 수 있는지에 대한 의문.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">근희</p>
-    <p class="dialogue">
-      처음에는 추리소설처럼 흥미진진하게 읽었지만, 마지막 장을 덮고 나니 오히려 더 많은 물음표가 남았다.
-    </p>
-  </article>
-  <hr>
-  <div class="blank"></div>
-  <article class="flex-center">
-    <div class="book book-coral" style="--w: 125; --h: 205; --scale: 2px">
-      <p class="title">에로스, 달콤씁쓸한</p>
-      <p class="title">Eros the Bittersweet</p>
-      <p class="info">
-        앤 카슨<br>
-        황유원<br>
-        난다<br>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        처음 이 모임을 결성하게 되었을 때. 세 명이 좋다던 계영을 무시하고 판을 키웠더랬지.
       </p>
-      <p class="first-line">
-        에로스를 최초로 "달콤씁쓸한"이라고 부른 이는 사포였다.
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        언제인지는 기억 안 나지만 김밥과 티라미수가 맛있었어요.
       </p>
-    </div>
-  </article>
-  <div class="blank"></div>
-  <article class="block">
-    <p class="description">
-      (계영. 200자 내외 책소개. 스비 입학지원서 느낌?)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">계영</p>
-    <p class="dialogue">
-      (짧은 평을 써 주세요)
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">여민</p>
-    <p class="dialogue">
-      모형 케이크 같은 책. 글이 아름답고 내용은 소화를 못하겠어요.
-    </p>
-  </article>
-  <article class="block">
-    <p class="character">은현</p>
-    <p class="dialogue">
-      아름다우면 괜찮다? 네!
-    </p>
-  </article>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        그냥 매번 책을 두고 좋았다, 싫었다 서로 솔직하게 의견을 나누던 게 오래 기억에 남을 듯!
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        나는 밤에 갔던 한강이 가장 기억에 남아 :)<br>
+        우리 내년에도 다시 가자-!
+      </p>
+    </article>
+    <hr>
+    <article class="block">
+      <p class="site">2025 to 2026.</p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 130; --h: 213; --scale: 2px">
+        <p class="title">사탄탱고</p>
+        <p class="title">Sátántangó</p>
+        <p class="info">
+          크러스너호르커이 라슬로<br>
+          조원규<br>
+          알마<br>
+        </p>
+        <p class="first-line">
+          어느 시월의 아침 끝없이 내릴 가을비의 첫 방울이 마을 서쪽의 갈라지고 소금기 먹을 땅으로 떨어질 즈음(이제 첫 서리가 내릴 때까지는 온통 악취 나는 진흙 바다가 펼쳐져 들길로 다니기도, 도시로
+          가기도 어려울 터이다), 후터키는 종소리에 잠에서 깨어났다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『사탄탱고』는 1980년대 헝가리의 해체된 집단농장을 배경으로 한다. 끊임없이 이어지는 만연체와 문단을 구분하지 않는 장황한 서술 방식은 이야기가 진행되는 듯하면서도 결국 제자리로 돌아오는 인물들의
+        삶과
+        닮아 있다. 앞으로 나아가지도, 그렇다고 완전히 멈추지도 못하는 흐름 속에서 남겨진 이들의 절망과 무력감이 드러난다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        모두가 자신의 불행을 외부의 탓으로 돌리는 가운데, 가장 유약하다고 여겨졌던 에슈티케만이 반성을 택했다는 사실이 오래도록 기억에 남는다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        희망이 없다는 사실을 샅샅이 살피는 몸짓이 이상하게 희망적이다. 추악한 것 같기도 아름다운 것 같기도 신성한 것 같기도 무정한 것 같기도… 어쩌면 그 모든 게 같은 말일지도 모른다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        끝을 알 수 없는 암울함이 이야기를 뒤덮어 가는데 이상하리만치 자연스럽게 느껴진다는 사실이 무섭다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 145; --h: 210; --scale: 2px">
+        <p class="title">소년이 온다</p>
+        <p class="info">
+          한강<br>
+          창비<br>
+        </p>
+        <p class="first-line">
+          비가 올 것 같아.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『소년이 온다』는 국가의 폭력이 개인의 삶에 남긴 지독한 상흔을 정면으로 마주하게 하는 작품이다. 1980년 5월의 광주에 존재했던 열다섯 살 소년 동호를 시작으로, 잔혹한 학살의 한가운데서 죽어가고
+        또
+        살아남은 이들의 이야기를 담았다. 인간의 존엄성이 훼손되는 순간이 얼마나 고통스러운지, 그럼에도 인간답게 살기 위해 우리가 무엇을 기억해야 하는지 깨닫는 데는 이 책 한 권으로 충분하다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        80년 5월의 광주를 이렇게 선명하고 잔혹하게 담아낼 수 있는 소설은 이번 생에선 다시 보기 힘들지 않을까.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        글은 역사를 쓰는 일일지, 한낱 시간을 기록하는 일일지. 당신은 어디에 닿고 싶어서 계속 그날들을 되살리나요.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        시공간을 넘어 그들의 고통을 감히 이해한다고 말할 수는 없지만, 그럼에도 함께 짊어지고 싶게 만드는 이야기였어.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 128; --h: 194; --scale: 2px">
+        <p class="title">채식주의자</p>
+        <p class="info">
+          한강<br>
+          창비<br>
+        </p>
+        <p class="first-line">
+          아내가 채식을 시작하기 전까지 나는 그녀가 특별한 사람이라고 생각한 적이 없었다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『채식주의자』는 「채식주의자」, 「몽고반점」, 「나무 불꽃」 세 편의 이야기가 연결된 연작 소설이다. 중심 인물인 영혜가 갑작스럽게 육식을 거부하면서 시작되는 사건들을 그려낸다. 지극히 사소해 보이는
+        선택이
+        끝없는 갈등과 충돌로 이어지는 이야기를 따라가다 보면 전형성에서 벗어난 존재를 향한 세계의 폭력성을 엿볼 수 있다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        제발 영혜 좀 그만 괴롭혀!
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        여자는 이해받고 싶지 않다. 여자는 공감을 원하지 않는다. 여자가 원하는 것은 '나'로 존재하는 것이다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        아름다운 문장으로 폭력과 욕망의 불편한 경계를 그려내며, 한 인간을 그 존재 자체로 존중한다는 것이 무엇인지 질문하게 했던 이야기.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 127; --h: 196; --scale: 2px">
+        <p class="title">3부작</p>
+        <p class="title">Trilogien</p>
+        <p class="info">
+          욘 포세<br>
+          홍재웅<br>
+          새움<br>
+        </p>
+        <p class="first-line">
+          아슬레와 알리다는 벼리빈의 거리들을 배회하고 있었는데, 아슬레는 그들이 가진 모든 물건을 담은 보따리 두 개를 어깨에 메고 손에는 아버지 시그발에게서 물려받은 바이올린이 든 가방을 쥐고, 알리다는
+          음식이 든 그물자루를 들고서, 그들은 이제껏 몇 시간이나 벼리빈의 거리들을 돌아다니며 머물 곳을 찾으려 했다, (중략)
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        「잠 못 드는 사람들」과 「올라브의 꿈」, 「해질 무렵」 세 편의 중편으로 구성된 연작 소설 『3부작』은 아슬레와 알리다, 두 연인을 주인공으로 한다. 글에 마침표가 없고 쉼표와 반복으로 리듬을
+        만든다.
+        욘 포세는 이야기를 만들기보다는 들리는 이야기를 쓴다고 말하기도 했다. "캐릭터는 이미 어떤 세계에 속해 살고 있고 나는 그쪽으로 귀를 기울일 뿐이다." 『3부작』 역시 사랑하는 연인을 주인공으로 한,
+        삶에 관한 이야기다. 이미 어떤 세계에 속해 살고 또 죽는 이들의 목소리가 윙윙거리는 소설이다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        안타까운 사랑 이야기를 애틋해하지 않는 방법? 모름. 현실감과 신비감이 본 적 없는 방식으로 뒤엉켜 있어서 더 아름다웠다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        처음 보는 문장 형식 때문에 의미 있는 독서였고 몰입했지만, 주인공들의 사랑은 조금 비현실적으로 느껴져서 완전히 공감하진 못했던..
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        축축해.. 불쾌해.. 근데 책을 덮진 못하겠다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 128; --h: 188; --scale: 2px">
+        <p class="title">아침 그리고 저녁</p>
+        <p class="title">Morgon og kveld</p>
+        <p class="info">
+          욘 포세<br>
+          박경희<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          더운물 더요 올라이, 늙은 산파 안나가 말한다
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        (채원. 200자 내외 책소개. 스비 입학지원서 느낌?)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        (짧은 평을 써 주세요)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        읽을 당시에는 그 정도로 인상적이진 않았지만 문득문득 생각나는 책. 이유 모를 만족감이 느껴져 좋다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        올해 읽은 책 중 가장 여운이 따뜻이 남았던 책이었다. 흐름을 따라가다 보면 나의 부모 그리고 나의 노년을 동시에 생각해 보게 된다. 나이를 먹어 가며 중간중간 다시 꺼내 읽고 싶은 책.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
+        <p class="title">단순한 열정</p>
+        <p class="title">Passion simple</p>
+        <p class="info">
+          아니 에르노<br>
+          최정수<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          첫 문장.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『단순한 열정』은 하나의 감정에 사로잡힌 인간의 모습을 가장 솔직하게 들여다보는 작품이다. 연하의 외국인 유부남과 사랑에 빠진 작가는 기다림과 설렘, 질투와 불안으로 가득했던 자신의 일상을 냉정하게
+        관찰하고 기록한다. 도덕적 판단을 내려놓고 강렬한 감정을 담담한 문장으로 풀어내는 작가의 글쓰기를 따라가다 보면, 어느새 한 개인의 열정은 누구나 공감할 수 있는 보편적인 감정이 된다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        "어느 날 밤, 에이즈 검사를 해봐야겠다는 생각이 들었다. 그 사람이 내게 그거라도 남겨놓았는지 모르잖아." 미친 문장.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        길티 플레저 끝판왕. 현실에서 일어난다고 생각하면 어질어질하지만 멈출 수 없는 도파민 유발제.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        책이어서인지, 작가의 역량 덕인지 건강하게 맛본 자극성. 맛있게 읽고 갑니다 -
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 128; --h: 188; --scale: 2px">
+        <p class="title">집착</p>
+        <p class="title">L'Occupation</p>
+        <p class="info">
+          아니 에르노<br>
+          정혜용<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          나는 늘 내가 쓴 글이 출간될 때쯤이면 내가 이 세상에 존재하지 않을 것처럼 글을 쓰고 싶어했다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『집착』 속 아니 에르노는 질투라는 감정을 놀라울 만큼 솔직하고 구체적으로 써 내려간다. 그 생생한 고백을 읽다 보면 이것이 소설인지 산문인지 모호해지는 순간이 찾아온다. 날것 그대로의 감정과 적나라한
+        묘사에 당황하는 독자도 있겠지만, 누군가의 삶을 들여다보며 자신의 마음을 돌아보기에는 이토록 솔직한 글이 더없이 좋을지도 모른다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        나는 이만큼 솔직하게 밑바닥을 드러낼 수 있을까. 그녀의 글은 나를 날카롭게 찌르며 파고든다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        솔직함이 무기인 여자는 노벨상을 받는다. 진짜와 가짜가 교묘한 작품.<br>
+        그리고 이 여자야 정신을 좀 차리시길 바랍니다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        진실은 어디에서 생겨납니까? 진실은 집착, 그러니까 집착하는 환상에서 생겨납니다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
+        <p class="title">낙원</p>
+        <p class="title">Paradise</p>
+        <p class="info">
+          압둘라자크 구르나<br>
+          왕은철<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          소년 먼저. 그의 이름은 유수프였다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        우리에게 허용된 낙원은 존재하는가.<br>
+        『낙원』은 제1차 세계대전 직전의 동아프리카를 배경으로, 아버지의 빚 때문에 부유한 상인에게 맡겨진 어린 소년 유수프를 중심으로 진행된다. 길을 떠나 낯선 환경과 사람들 속에서 세계를 알아가는 그의
+        시선과
+        유럽 식민주의의 확장, 그리고 다가오는 전쟁의 그림자가 겹쳐진다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        구전처럼 전해지는 듯한 문장들. 제3세계의 텍스트를 더 읽고 싶어졌다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        국가가 아니라 부족과 종교가 묶어주는 공동체, 동아프리카를 만날 수 있었던 이야기.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        나의 무지와 세계가 가려놓은 이야기를 다 들춰볼 수 있다면 얼마나 좋을까?
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 137; --h: 210; --scale: 2px">
+        <p class="title">야생 붓꽃</p>
+        <p class="title">The Wild Iris</p>
+        <p class="info">
+          루이즈 글릭<br>
+          정은귀<br>
+          시공사<br>
+        </p>
+        <p class="first-line">
+          내 고통의 끝자락에<br>
+          문이 하나 있었어.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        자연의 풍경을 섬세하게 포착하던 에밀리 디킨슨, 자연을 깊이 관찰하며 그 안에서 인간의 삶을 성찰하던 메리 올리버. 두 시인의 시와 나란히 놓고 읽으면 루이즈 글릭의 시가 더욱 특별하게 다가온다.
+        글릭은
+        자연 그 자체가 되어 탄생과 죽음, 인간과 신을 이야기하며 읽는 이의 영혼을 깊이 끌어당긴다. 자연의 순환을 보여주며, 살아간다는 것은 어떤 의미인지 되묻게 한다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        서정시의 정석이란 이런 것일까. 노벨문학상이 주목한 글릭만의 'unmistakable poetic voice'를 실감하게 하는 시집이다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        여름 시작 바로 앞에서 읽어 좋았다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        이 시집을 읽으면서 떠올릴 장면들이 있다는 게 좋았다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 132; --h: 225; --scale: 2px">
+        <p class="title">관객모독</p>
+        <p class="title">Publikumsbeschimpfung</p>
+        <p class="info">
+          페터 한트케<br>
+          윤용호<br>
+          민음사<br>
+        </p>
+        <p class="first-line">
+          배우를 위한 규칙들<br>
+          가톨릭 성당에서 신부와 신자들이 번갈아 올리는 기도를 귀 기울여 들을 것.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『관객모독』 은 문제적 작가의 문제적 작품이다. 기성 문학계에 독설을 뱉으며 등장한 오스트리아 극작가 페터 한트케는 세르비아의 독재자이자 학살자를 옹호해 논란을 불러일으켰고 『관객모독』
+        역시 제목 그대로 관객들을 모독하며 욕설을 퍼붓는 충격적인 작품이다. 새롭다는 것이 곧 위대하다는 뜻은 아니지만, 『관객모독』에는 확실히 독보적인 점이 있다. 의미와 단절된 단어를 다루는 방식,
+        낯선 형식에서 전해지는 메시지, 문학에는 필수적이지만 그 재료가 생경한 리듬 같은 것들.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        아주 호된 기쁨. 책에 상처받고 싶어 하는 분들 이해하시죠?
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        굳이 말해서 숨이 막히는 문장들.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        나는 이 연극에서 관객이었다. 모독을 느꼈다는 의미이다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 132; --h: 225; --scale: 2px">
+        <p class="title">방랑자들</p>
+        <p class="title">Bieguni</p>
+        <p class="info">
+          올가 토카르추크<br>
+          최성은<br>
+          민음사<br>
+        </p>
+        <p class="first-line">
+          나는 서너 살이다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        인생 살다보면 한번쯤은 만날 것 같은 인물들의 연속.<br>
+        이것이 드라마라면 조연들만이 출연하는 세상.<br>
+        올가는 사람 사이의 경계를 넘나들며 방랑하는 문체로 기어코 나무가 아닌 숲을, 별이 아닌 별자리를 그린다. 소설 속 등장인물들은 모두 각기 다른 캐릭터와 사연을 가졌지만 절묘하게도 하나의 방향을 가지고
+        있다. 그것은 박제일까 방랑일까?
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        어쨌든 나는 지긋지긋한 인간들 틈에 사는 지겨운 인간. 그래도 멀리서 보면 사자자리!
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        책 속을 이리저리, 마음껏 활보할 수 있도록 잘 짜인 미로 혹은 맵. 방랑은 역시 즐거워.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        끝없이 방랑하라는데 난 박제된 표본도 나쁘지 않다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 127; --h: 188; --scale: 2px">
+        <p class="title">남아 있는 나날</p>
+        <p class="title">The Remains of the Day</p>
+        <p class="info">
+          가즈오 이시구로<br>
+          송은경<br>
+          민음사<br>
+        </p>
+        <p class="first-line">
+          첫 문장.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        『남아 있는 나날』은 평생을 집사로 살아온 스티븐스가 생애 첫 여행을 떠나는 이야기다. 길 위의 풍경 사이로 사랑하는 여인과 아버지, 그리고 30년 넘게 모셔 온 달링턴 경에 대한 회상이 교차되며
+        이야기가
+        진행된다. 그가 '위대한 집사'에 대한 신념을 말할 때마다, 그 신념을 지키는 동안 무엇을 놓쳤는지 자꾸 생각하게 된다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">유라</p>
+      <p class="dialogue">
+        나에게 뭐가 중요한지 계속 돌아보고, 그리고 언제나 바뀔 수 있다는 것을 잊지 말자.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        품위는 누가 결정하는 것인가. 행동은 누가 하는 것인가. 어딘가 자유로움이 그리워진다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        지금까지도 그래 왔지만 앞으로는 더 마음 가는 대로 솔직하게 살아야지.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 155; --h: 225; --scale: 2px">
+        <p class="title">전쟁은 여자의 얼굴을 하지 않았다</p>
+        <p class="title">У войны не женское лицо</p>
+        <p class="info">
+          스베틀라나 알렉시예비치<br>
+          박은정<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          나는 전쟁에 대한 책을 쓰고 있다……
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        전쟁에 참여한 여성들의 목소리를 엮은 전쟁문학. 제2차 세계대전에는 백만이 넘는 여성들이 참전했지만 그 누구도 궁금해하거나, 기억하지도 않던 이들의 이야기를 한 권으로 엮어냈다. 전쟁 이전과 이후
+        여자의
+        삶은 어떻게 바뀌었을까? 그곳에서 여자가 본 것들은 무엇이었나?
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        때로는 숲보다 나무의 옹이를 보아야 한다. 그 흔적은 숲보다 오래갈 것이다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">채원</p>
+      <p class="dialogue">
+        낱낱의 사람, 낱낱의 감정, 낱낱의 이야기를 들어야 할 필요는 분명히 있다.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">수현</p>
+      <p class="dialogue">
+        전쟁 앞에 성별 따위는 없다. 그날의 참상을 말하는 데 남성이라는 자격은 필요 없다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 140; --h: 210; --scale: 2px">
+        <p class="title">어두운 상점들의 거리</p>
+        <p class="title">Rue des Boutiques Obscures</p>
+        <p class="info">
+          파트릭 모디아노<br>
+          김화영<br>
+          문학동네<br>
+        </p>
+        <p class="first-line">
+          나는 아무것도 아니다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        (계영. 200자 내외 책소개. 스비 입학지원서 느낌?)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        (짧은 평을 써 주세요)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">가현</p>
+      <p class="dialogue">
+        기억 없는 내가 계속 살아가기 위해서 필요한 것과 그런 내가 여전히 나로 존재할 수 있는지에 대한 의문.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">근희</p>
+      <p class="dialogue">
+        처음에는 추리소설처럼 흥미진진하게 읽었지만, 마지막 장을 덮고 나니 오히려 더 많은 물음표가 남았다.
+      </p>
+    </article>
+    <hr>
+    <div class="blank"></div>
+    <article class="flex-center">
+      <div class="book book-coral" style="--w: 125; --h: 205; --scale: 2px">
+        <p class="title">에로스, 달콤씁쓸한</p>
+        <p class="title">Eros the Bittersweet</p>
+        <p class="info">
+          앤 카슨<br>
+          황유원<br>
+          난다<br>
+        </p>
+        <p class="first-line">
+          에로스를 최초로 "달콤씁쓸한"이라고 부른 이는 사포였다.
+        </p>
+      </div>
+    </article>
+    <div class="blank"></div>
+    <article class="block">
+      <p class="description">
+        (계영. 200자 내외 책소개. 스비 입학지원서 느낌?)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">계영</p>
+      <p class="dialogue">
+        (짧은 평을 써 주세요)
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">여민</p>
+      <p class="dialogue">
+        모형 케이크 같은 책. 글이 아름답고 내용은 소화를 못하겠어요.
+      </p>
+    </article>
+    <article class="block">
+      <p class="character">은현</p>
+      <p class="dialogue">
+        아름다우면 괜찮다? 네!
+      </p>
+    </article>
 
 
+
+  </main>
 
   <footer class="footer">
     <nav class="nav" data-href="temp.html">

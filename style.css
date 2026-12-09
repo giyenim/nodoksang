@@ -8,6 +8,10 @@
 body {
   margin: 1rem;
   padding-bottom: 5rem;
+}
+
+/* 본문 영역에만 적용 (header는 header.css만 영향받도록 body에 두지 않음) */
+main {
   text-align: center;
 }
 
