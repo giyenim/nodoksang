@@ -13,8 +13,10 @@
   <header>
     <!-- 책 더미: 원하는 위치에 이 블록을 그대로 넣으세요.
      위쪽 책이 아래 책을 가리도록 맨 아래 책(11월)부터 적습니다.
-     크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다. -->
-    <div class="header-pile" style="--w:280px">
+     크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다.
+     --w는 평소 280px(상자 약 473×344px), 화면이 좁으면 상자가 화면 폭(body 좌우 여백 2rem 제외)에 맞도록 줄어듭니다.
+     1.6889는 상자 너비 ÷ --w 비율(header.css의 width 계산과 같은 값). -->
+    <div class="header-pile" style="--w: min(280px, calc((100vw - 2rem) / 1.6889))">
       <div class="header-pile__slot" style="--x:-0.2444;--y:0.2861">
         <div class="header-book" style="--rx:60deg;--rz:12deg">
           <div class="header-book__cover">
