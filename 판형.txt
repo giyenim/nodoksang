@@ -1,15 +1,15 @@
-사탄탱고 : 130 * 213
-소년이 온다 : 145 * 210
-채식주의자 : 128 * 194
-3부작 : 127 * 196
-아침 그리고 저녁 : 128 * 188
-단순한 열정 : 140 * 210
-집착 : 128 * 188
-낙원 : 140 * 210
-야생 붓꽃 : 137 * 210
-관객모독 : 132 * 225
-방랑자들 : 132 * 225
-남아 있는 나날 : 127 * 188
-전쟁은 여자의 얼굴을 하지 않았다 : 155 * 225
-어두운 상점들의 거리 : 140 * 210
-에로스, 달콤씁쓸한 : 125 * 205
+사탄탱고 : 130 * 213 / darkolivegreen=#B50007 darkslateblue=#1C294A lightcoral=#839095
+소년이 온다 : 145 * 210 / darkolivegreen=#808145 darkslateblue=#D3D49B lightcoral=#734E26
+채식주의자 : 128 * 194 / darkolivegreen=#4D74B5 darkslateblue=#33397A lightcoral=#4D1922
+3부작 : 127 * 196 / darkolivegreen=#869DAB darkslateblue=#9BBFD4 lightcoral=#559CE7
+아침 그리고 저녁 : 128 * 188 / darkolivegreen=#357693 darkslateblue=#B2DBE1 lightcoral=#A05E27
+단순한 열정 : 140 * 210 / darkolivegreen=#B7938F darkslateblue=#C8CECA lightcoral=#D1C2B8
+집착 : 128 * 188 / darkolivegreen=#970B86 darkslateblue=#1C4A44 lightcoral=#BE2D38
+낙원 : 140 * 210 / #3B7018, #50254A, #6E893E
+야생 붓꽃 : 137 * 210 / #23AC38, #4A1C20, #2DBEB7
+관객모독 : 132 * 225 / #EE4F05, #171215, #F5F4E5
+방랑자들 : 132 * 225 / #F8A87d, #322D2A, #B9E9F9
+남아 있는 나날 : 127 * 188 / #F7E94B, #F1A34B, #724F3d
+전쟁은 여자의 얼굴을 하지 않았다 : 155 * 225 / #192929, #4A3E1C, #711414
+어두운 상점들의 거리 : 140 * 210 / #85A8E4, #4361B0, #232E75
+에로스, 달콤씁쓸한 : 125 * 205 / #846766, #493938, #DCDFDE

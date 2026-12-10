@@ -61,7 +61,7 @@ dl {
   font-weight: 400;
   line-height: 1.8;
   word-break: keep-all;
-  color: darkolivegreen;
+  color: var(--color-first);
 }
 
 .description {
@@ -70,7 +70,7 @@ dl {
   font-weight: 400;
   line-height: 1.8;
   word-break: keep-all;
-  color: darkslateblue
+  color: var(--color-second);
 }
 
 .character {
@@ -79,7 +79,7 @@ dl {
   font-weight: 400;
   line-height: 1.8;
   word-break: keep-all;
-  color: lightcoral;
+  color: var(--color-third);
 }
 
 .dialogue {
@@ -94,39 +94,35 @@ dl {
 .book {
   width: calc(var(--w) * var(--scale));
   height: calc(var(--h) * var(--scale));
-  border: 1px solid;
+  border: 1px solid var(--color-first);
   box-sizing: border-box;
-}
-
-.book-coral {
   padding: 1rem;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  border-color: lightcoral;
 }
 
 .year {
   font-family: 'Asta Sans', sans-serif;
   font-size: 0.9rem;
   line-height: 1.8;
-  color: darkolivegreen;
+  color: var(--color-first);
 }
 
 .title {
   font-family: 'Gowun Batang', serif;
   font-size: 0.9rem;
   line-height: 1.8;
-  color: lightcoral;
+  color: var(--color-first);
 }
 
 .info {
   font-family: 'Asta Sans', sans-serif;
   font-size: 0.9rem;
   line-height: 1.8;
-  color: darkslateblue;
+  color: var(--color-second);
 }
 
 .first-line {

@@ -1,14 +1,11 @@
 /* ===== 3D 텍스트 책 더미 =====
    판형(110:175)과 글자 크기는 .header-pile의 --w 하나로 정해지고, 모든 책이 같은 값을 물려받습니다.
    책마다 다른 값은 HTML style 속성의 --rx(기울기), --rz(회전), --x/--y(상자 가운데 기준 위치, --w에 대한 비율)뿐입니다. */
-
-/* header 안의 상자를 가로 가운데로 */
 header {
     display: flex;
     justify-content: center;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
 }
-
 
 .header-pile {
     --w: 280px;
