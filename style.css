@@ -24,7 +24,7 @@ html:not(.has-theme) main {
 main {
   max-width: 440px;
   box-sizing: border-box;
-  margin: 0 auto;
+  margin: 0 auto 2rem;
   padding: 0 2rem;
   text-align: center;
 }
