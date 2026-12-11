@@ -22,6 +22,10 @@ shelfBooks.forEach((book) => {
 
 let savedTitle = null;
 try {
+  // 새로고침이면 고른 책을 지우고 처음(모두 네모)부터 시작
+  if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+    sessionStorage.removeItem(STORAGE_KEY);
+  }
   savedTitle = sessionStorage.getItem(STORAGE_KEY);
 } catch (error) {
   // 저장소를 쓸 수 없는 환경에서는 아무것도 하지 않음

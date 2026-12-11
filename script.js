@@ -15,6 +15,9 @@ function applyColors(book) {
       document.documentElement.style.setProperty(varName, colors[i]);
   });
 
+  // 테마가 정해졌음을 표시 → main이 나타남 (style.css의 .has-theme)
+  document.documentElement.classList.add("has-theme");
+
   // 같은 제목의 헤더 책에 is-selected 표시 (header.css 참고)
   const title = bookTitle(book);
   headerBooks.forEach((headerBook) => {
@@ -28,7 +31,7 @@ function applyColors(book) {
 }
 
 // 고른 책 제목은 홈과 credit 페이지가 같이 씀 (credit/credit.js).
-// sessionStorage라서 같은 탭에서 페이지를 오갈 때만 이어지고, 새로 들어오면 다시 랜덤
+// sessionStorage라서 같은 탭에서 페이지를 오갈 때만 이어지고, 새로 들어오거나 새로고침하면 테마 없이 시작
 const STORAGE_KEY = "nodoksang:selectedBook";
 
 function saveSelectedTitle(title) {
@@ -41,18 +44,20 @@ function saveSelectedTitle(title) {
 
 function loadSelectedTitle() {
   try {
+    // 새로고침이면 고른 책을 지우고 처음(테마 없음)부터 시작
+    if (performance.getEntriesByType("navigation")[0]?.type === "reload") {
+      sessionStorage.removeItem(STORAGE_KEY);
+    }
     return sessionStorage.getItem(STORAGE_KEY);
   } catch (error) {
     return null;
   }
 }
 
-// 첫 화면: 이전에 고른 책(credit 페이지에서 고른 책 포함)이 있으면 그 책, 없으면 랜덤
-if (books.length) {
-  const saved = loadSelectedTitle();
-  const savedBook = [...books].find((b) => bookTitle(b) === saved);
-  applyColors(savedBook || books[Math.floor(Math.random() * books.length)]);
-}
+// 첫 화면: 이전에 고른 책(credit 페이지에서 고른 책 포함)이 있으면 그 테마로 바로 시작.
+// 없으면 테마 없이(모두 검은색, main 숨김) 시작하고, 헤더 책을 눌러 고르면 테마가 정해짐
+const savedBook = [...books].find((b) => bookTitle(b) === loadSelectedTitle());
+if (savedBook) applyColors(savedBook);
 
 books.forEach((book) => {
   book.addEventListener("click", () => applyColors(book));

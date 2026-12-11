@@ -5,8 +5,20 @@
 /* Gowun Dodum(고운돋움): font-weight 400만 지원 */
 @import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap');
 
+:root {
+  /* 테마가 정해지기 전에는 모두 검은색 (테마 색은 script.js가 정함) */
+  --color-first: #000000;
+  --color-second: #000000;
+  --color-third: #000000;
+}
+
 body {
   margin: 0;
+}
+
+/* 테마가 정해지기 전(script.js가 html에 has-theme를 붙이기 전)에는 헤더와 footer만 보임 */
+html:not(.has-theme) main {
+  display: none;
 }
 
 main {
