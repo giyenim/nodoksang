@@ -41,6 +41,18 @@ header {
     top: 50%;
     /* --x, --y는 상자 가운데 기준 위치를 --w에 대한 비율로 적은 값 (예: --x:0.1 = --w의 10%) */
     transform: translate(-50%, -50%) translate(calc(var(--x, 0) * var(--w)), calc(var(--y, 0) * var(--w)));
+    /* 슬롯과 .header-book은 눕지 않은 투명한 상자라 아래 책을 가려 클릭을 가로챔.
+       상자는 클릭을 통과시키고, 눈에 보이는 면(표지, 책등 등)만 클릭을 받게 함 */
+    pointer-events: none;
+}
+
+.header-book__cover,
+.header-book__top,
+.header-book__bottom,
+.header-book__fore,
+.header-book__spine {
+    pointer-events: auto;
+    cursor: pointer;
 }
 
 .header-book {
@@ -48,8 +60,6 @@ header {
     /* 기본 기울기 (책마다 style로 덮어씀) */
     --rz: -38deg;
     /* 기본 회전 */
-    --ink: #000000;
-    /* 글자 색 */
     --cover-bg: #ffffff;
     /* 표지 배경 */
     --spine-bg: #ffffff;
@@ -79,13 +89,19 @@ header {
     padding: var(--pad);
     font-size: var(--fs);
     line-height: 1.09;
-    color: var(--ink);
+    color: var(--color-first);
+    /* 노벨독자상, 월, 년도 */
     background: var(--cover-bg);
     overflow: hidden;
 }
 
 .header-book__cover p {
     margin: 0;
+}
+
+/* 작가 이름(한글, 원어)과 국가 */
+.header-book__writer {
+    color: var(--color-third);
 }
 
 /* 윗면 (표지 왼쪽 짧은 변) */
@@ -138,7 +154,8 @@ header {
     padding: 0 var(--pad);
     font-size: var(--fs);
     line-height: var(--t);
-    color: var(--ink);
+    color: var(--color-second);
+    /* 책 제목 */
     background: var(--spine-bg);
     overflow: hidden;
 }

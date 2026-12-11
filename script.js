@@ -18,3 +18,10 @@ if (books.length) {
 books.forEach((book) => {
   book.addEventListener('click', () => applyColors(book));
 });
+
+// 헤더 책 더미의 책을 누르면 책등 제목과 같은 제목의 책 네모를 찾아 그 책의 색으로 바꿈
+document.querySelectorAll('.header-book').forEach((headerBook) => {
+  const title = headerBook.querySelector('.header-book__spine')?.textContent.trim();
+  const book = [...books].find((b) => b.querySelector('.title')?.textContent.trim() === title);
+  if (book) headerBook.addEventListener('click', () => applyColors(book));
+});
