@@ -68,3 +68,52 @@ headerBooks.forEach((headerBook) => {
   const book = [...books].find((b) => bookTitle(b) === headerTitle(headerBook));
   if (book) headerBook.addEventListener("click", () => applyColors(book));
 });
+
+// data-reveal이 있는 글자를 누르면, 그 글자(를 감싼 article)는 사라지고
+// data-reveal 값과 같은 id의 숨겨진 내용이 나타남
+document.querySelectorAll("[data-reveal]").forEach((trigger) => {
+  trigger.addEventListener("click", () => {
+    const target = document.getElementById(trigger.dataset.reveal);
+    if (!target) return;
+    target.hidden = false;
+    (trigger.closest("article") || trigger).hidden = true;
+  });
+});
+
+// '2025 to 2026.'처럼 .color-letters가 붙은 글자는 한 글자씩 책 테마 색 중 하나로 보이고,
+// 1초마다 색이 바뀜. 한 번에 같은 색이 두 글자에 쓰이지 않음 (띄어쓰기는 제외)
+const themeColors = [
+  ...new Set(
+    [...books].flatMap((book) => (book.dataset.colors || "").toUpperCase().split(" ").filter(Boolean)),
+  ),
+];
+
+document.querySelectorAll(".color-letters").forEach((element) => {
+  const text = element.textContent;
+  element.setAttribute("aria-label", text);
+  element.textContent = "";
+  const letters = [...text]
+    .map((char) => {
+      const span = document.createElement("span");
+      span.textContent = char;
+      span.setAttribute("aria-hidden", "true");
+      element.append(span);
+      return char.trim() ? span : null;
+    })
+    .filter(Boolean);
+
+  function paint() {
+    // 색을 섞은 뒤 앞에서부터 글자 수만큼 써서 겹치지 않게 함
+    const shuffled = [...themeColors];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    letters.forEach((span, i) => {
+      span.style.color = shuffled[i % shuffled.length];
+    });
+  }
+
+  paint();
+  setInterval(paint, 1000);
+});

@@ -139,3 +139,8 @@ hr {
   word-break: keep-all;
   color: black;
 }
+
+/* 누르면 아래 내용이 나타나는 글자 */
+.reveal-toggle {
+  cursor: pointer;
+}
