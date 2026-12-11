@@ -15,9 +15,10 @@
      위쪽 책이 아래 책을 가리도록 맨 아래 책부터 적습니다.
      크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다.
      상자는 화면 폭 - 2rem, 화면 높이 - 2rem 안에 들어가는 가장 큰 크기가 되고(상자 비율 375:620), 책도 같은 비율로 커지고 작아집니다.
+     단, 상자 너비는 최소 375px(높이 620px), 최대 440px입니다. clamp(최소, 화면에 맞춘 값, 최대)로 정합니다.
      1.8382는 상자 너비 ÷ --w, 3.0392는 상자 높이 ÷ --w 비율(아래 width, height 계산과 같은 값). -->
     <div class="header-pile"
-      style="--w: min(calc((100vw - 2rem) / 1.8382), calc((100svh - 2rem) / 3.0392)); width: calc(var(--w) * 1.8382); height: calc(var(--w) * 3.0392)">
+      style="--w: clamp(375px / 1.8382, min(calc((100vw - 2rem) / 1.8382), calc((100svh - 2rem) / 3.0392)), 440px / 1.8382); width: calc(var(--w) * 1.8382); height: calc(var(--w) * 3.0392)">
       <div class="header-pile__slot" style="--x:-0.2008;--y:1.1359">
         <div class="header-book" style="--rx:60deg;--rz:12deg">
           <div class="header-book__cover">

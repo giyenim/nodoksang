@@ -13,6 +13,8 @@ body {
 /* 본문 영역에만 적용 (header는 header.css만 영향받도록 body에 두지 않음) */
 main {
   max-width: 440px;
+  box-sizing: border-box;
+  /* 패딩까지 포함해서 440px */
   margin: 0 auto;
   padding: 0 2rem;
   text-align: center;

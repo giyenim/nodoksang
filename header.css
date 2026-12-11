@@ -10,6 +10,8 @@ header {
     height: 100vh;
     /* 휴대폰 주소창을 뺀 실제 보이는 높이 (지원하는 브라우저에서 위 값을 덮어씀) */
     height: 100svh;
+    /* 책 더미 상자의 최소 높이(620px)보다 header가 낮아져 위쪽이 잘리지 않게 */
+    min-height: 620px;
     margin-bottom: 3rem;
 }
 
