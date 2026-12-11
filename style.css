@@ -6,12 +6,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap');
 
 body {
-  margin: 1rem;
-  padding-bottom: 5rem;
+  margin: 0;
+  /* 브라우저 기본 여백(8px)도 없앰 */
 }
 
 /* 본문 영역에만 적용 (header는 header.css만 영향받도록 body에 두지 않음) */
 main {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 0 2rem;
   text-align: center;
 }
 
