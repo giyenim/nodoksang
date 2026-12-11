@@ -66,6 +66,10 @@ header {
     /* 책등 배경 */
     --top-bg: #ffffff;
     /* 윗면, 아랫면, 앞면 배경 */
+    --ink-first: var(--color-first);
+    --ink-second: var(--color-second);
+    --ink-third: var(--color-third);
+    /* 글자 색 3종 (페이지 색을 그대로 씀) */
     position: relative;
     width: var(--w);
     height: var(--h);
@@ -74,6 +78,14 @@ header {
     font-family: "Asta Sans", "Inter", sans-serif;
     font-weight: 300;
     white-space: nowrap;
+}
+
+/* header에 header--select-only가 있으면(test1 페이지) 선택된 책만 색을 쓰고 나머지는 검은색.
+   선택된 책에는 script.js가 is-selected를 붙임 */
+.header--select-only .header-book:not(.is-selected) {
+    --ink-first: #000000;
+    --ink-second: #000000;
+    --ink-third: #000000;
 }
 
 /* 표지 */
@@ -89,7 +101,7 @@ header {
     padding: var(--pad);
     font-size: var(--fs);
     line-height: 1.09;
-    color: var(--color-first);
+    color: var(--ink-first);
     /* 노벨독자상, 월, 년도 */
     background: var(--cover-bg);
     overflow: hidden;
@@ -101,7 +113,7 @@ header {
 
 /* 작가 이름(한글, 원어)과 국가 */
 .header-book__writer {
-    color: var(--color-third);
+    color: var(--ink-third);
 }
 
 /* 윗면 (표지 왼쪽 짧은 변) */
@@ -154,7 +166,7 @@ header {
     padding: 0 var(--pad);
     font-size: var(--fs);
     line-height: var(--t);
-    color: var(--color-second);
+    color: var(--ink-second);
     /* 책 제목 */
     background: var(--spine-bg);
     overflow: hidden;
