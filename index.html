@@ -4,19 +4,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>노벨 독자를 위한 웹사이트</title>
+  <title>노벨독자를 위한 웹사이트</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
 </head>
 
 <body>
-  <header>
-    <!-- 책 더미: 원하는 위치에 이 블록을 그대로 넣으세요.
-     위쪽 책이 아래 책을 가리도록 맨 아래 책부터 적습니다.
-     크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다.
-     상자는 화면 폭 - 2rem, 화면 높이 - 2rem 안에 들어가는 가장 큰 크기가 되고(상자 비율 375:620), 책도 같은 비율로 커지고 작아집니다.
-     단, 상자 너비는 최소 375px(높이 620px), 최대 440px입니다. clamp(최소, 화면에 맞춘 값, 최대)로 정합니다.
-     1.8382는 상자 너비 ÷ --w, 3.0392는 상자 높이 ÷ --w 비율(아래 width, height 계산과 같은 값). -->
+  <header class="header--select-only">
+    <!-- 맨 아래 책부터 적음. 1.8382 = 상자 너비 ÷ --w, 3.0392 = 상자 높이 ÷ --w
+     책등 제목은 책 네모의 한글 제목과 같아야 눌렀을 때 색이 바뀜 -->
     <div class="header-pile"
       style="--w: clamp(375px / 1.8382, min(calc((100vw - 2rem) / 1.8382), calc((100svh - 2rem) / 3.0392)), 440px / 1.8382); width: calc(var(--w) * 1.8382); height: calc(var(--w) * 3.0392)">
       <div class="header-pile__slot" style="--x:-0.2008;--y:1.1359">
@@ -444,8 +441,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#B50007 #1C294A #839095"
-        style="--w: 130; --h: 213; --scale: 2px">
+      <div class="book" data-colors="#B50007 #1C294A #839095" style="--w: 130; --h: 213; --scale: 2px">
         <p class="title">사탄탱고</p>
         <p class="title">Sátántangó</p>
         <p class="info">
@@ -488,8 +484,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#808145 #D3D49B #734E26"
-        style="--w: 145; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#808145 #D3D49B #734E26" style="--w: 145; --h: 210; --scale: 2px">
         <p class="title">소년이 온다</p>
         <p class="info">
           한강<br>
@@ -529,8 +524,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#4D74B5 #33397A #4D1922"
-        style="--w: 128; --h: 194; --scale: 2px">
+      <div class="book" data-colors="#4D74B5 #33397A #4D1922" style="--w: 128; --h: 194; --scale: 2px">
         <p class="title">채식주의자</p>
         <p class="info">
           한강<br>
@@ -570,8 +564,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#869DAB #9BBFD4 #559CE7"
-        style="--w: 127; --h: 196; --scale: 2px">
+      <div class="book" data-colors="#869DAB #9BBFD4 #559CE7" style="--w: 127; --h: 196; --scale: 2px">
         <p class="title">3부작</p>
         <p class="title">Trilogien</p>
         <p class="info">
@@ -615,8 +608,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#357693 #B2DBE1 #A05E27"
-        style="--w: 128; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#357693 #B2DBE1 #A05E27" style="--w: 128; --h: 188; --scale: 2px">
         <p class="title">아침 그리고 저녁</p>
         <p class="title">Morgon og kveld</p>
         <p class="info">
@@ -656,8 +648,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#B7938F #C8CECA #D1C2B8"
-        style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#B7938F #C8CECA #D1C2B8" style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">단순한 열정</p>
         <p class="title">Passion simple</p>
         <p class="info">
@@ -698,8 +689,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#970B86 #1C4A44 #BE2D38"
-        style="--w: 128; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#970B86 #1C4A44 #BE2D38" style="--w: 128; --h: 188; --scale: 2px">
         <p class="title">집착</p>
         <p class="title">L'Occupation</p>
         <p class="info">
@@ -741,8 +731,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#3B7018 #50254A #6E893E"
-        style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#3B7018 #50254A #6E893E" style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">낙원</p>
         <p class="title">Paradise</p>
         <p class="info">
@@ -785,8 +774,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#23AC38 #4A1C20 #2DBEB7"
-        style="--w: 137; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#23AC38 #4A1C20 #2DBEB7" style="--w: 137; --h: 210; --scale: 2px">
         <p class="title">야생 붓꽃</p>
         <p class="title">The Wild Iris</p>
         <p class="info">
@@ -829,8 +817,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#EE4F05 #171215 #F5F4E5"
-        style="--w: 132; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#EE4F05 #171215 #F5F4E5" style="--w: 132; --h: 225; --scale: 2px">
         <p class="title">관객모독</p>
         <p class="title">Publikumsbeschimpfung</p>
         <p class="info">
@@ -873,8 +860,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#F8A87D #322D2A #B9E9F9"
-        style="--w: 132; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#F8A87D #322D2A #B9E9F9" style="--w: 132; --h: 225; --scale: 2px">
         <p class="title">방랑자들</p>
         <p class="title">Bieguni</p>
         <p class="info">
@@ -917,8 +903,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#F7E94B #F1A34B #724F3D"
-        style="--w: 127; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#F7E94B #F1A34B #724F3D" style="--w: 127; --h: 188; --scale: 2px">
         <p class="title">남아 있는 나날</p>
         <p class="title">The Remains of the Day</p>
         <p class="info">
@@ -960,8 +945,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#192929 #4A3E1C #711414"
-        style="--w: 155; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#192929 #4A3E1C #711414" style="--w: 155; --h: 225; --scale: 2px">
         <p class="title">전쟁은 여자의 얼굴을 하지 않았다</p>
         <p class="title">У войны не женское лицо</p>
         <p class="info">
@@ -1003,8 +987,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#85A8E4 #4361B0 #232E75"
-        style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#85A8E4 #4361B0 #232E75" style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">어두운 상점들의 거리</p>
         <p class="title">Rue des Boutiques Obscures</p>
         <p class="info">
@@ -1044,8 +1027,7 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-colors="#846766 #493938 #DCDFDE"
-        style="--w: 125; --h: 205; --scale: 2px">
+      <div class="book" data-colors="#846766 #493938 #DCDFDE" style="--w: 125; --h: 205; --scale: 2px">
         <p class="title">에로스, 달콤씁쓸한</p>
         <p class="title">Eros the Bittersweet</p>
         <p class="info">
@@ -1086,8 +1068,12 @@
 
 
   </main>
+  <footer data-href="credit/index.html">
+    <p><span class="footer-ball">→</span><span class="footer-label-start">노벨독자를 위한 웹사이트</span><span class="footer-label-end">크레딧</span></p>
+  </footer>
 
   <script src="script.js"></script>
+  <script src="footer.js"></script>
 </body>
 
 </html>

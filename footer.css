@@ -1,0 +1,54 @@
+/* 홈과 credit 페이지가 같이 쓰는 footer (공 굴리기, footer.js) */
+
+/* 스크롤해도 항상 화면 왼쪽 위에 붙어 있음.
+   시계방향 90도로 돌려 왼쪽 가장자리를 따라 위에서 아래로 읽힘 */
+footer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  /* 왼쪽 위 모서리를 기준으로 돌린 뒤, 화면 밖으로 나간 만큼(자기 높이) 다시 오른쪽으로 */
+  transform-origin: top left;
+  transform: rotate(90deg) translateY(-100%);
+  white-space: nowrap;
+  font-family: 'Asta Sans', sans-serif;
+  font-weight: 300;
+  color: #000000;
+  text-align: left;
+}
+
+/* 공과 글자를 한 줄에 놓고 세로 가운데를 맞춤 */
+footer p {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* 화면 맨 아래, 공이 멈추는 자리 바로 앞에 놓이는 글자 (위치는 footer.js가 정함).
+   처음에는 완전히 가려 두고, 공이 지나가면서 드러남 */
+.footer-label-end {
+  position: absolute;
+  top: 50%;
+  transform: translate(-100%, -50%);
+  clip-path: inset(0 100% 0 0);
+}
+
+/* 글자 앞(왼쪽 시작)에 그리는 공 */
+.footer-ball {
+  /* 안의 화살표를 가로세로 가운데로 */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  width: 28px;
+  height: 28px;
+  margin-right: 0.4em;
+  border: 1px solid #000000;
+  border-radius: 50%;
+  flex: none;
+  /* 굴러가면서 글자 위를 지나갈 때 글자를 가림 */
+  position: relative;
+  z-index: 1;
+  background: #ffffff;
+  cursor: pointer;
+}
