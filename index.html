@@ -11,8 +11,134 @@
 
 <body>
   <header>
-    <div class="header-pile" data-pile="month12to2" style="--w: min(280px, calc((100vw - 2rem) / 1.6889))">
-      <div class="header-pile__slot" style="--x:0.2636;--y:0.2000">
+    <!-- 책 더미: 원하는 위치에 이 블록을 그대로 넣으세요.
+     위쪽 책이 아래 책을 가리도록 맨 아래 책부터 적습니다.
+     크기는 --w 하나로 조절합니다. --x, --y는 px가 아니라 --w에 곱하는 비율입니다.
+     상자는 화면 폭 - 2rem, 화면 높이 - 2rem 안에 들어가는 가장 큰 크기가 되고(상자 비율 375:620), 책도 같은 비율로 커지고 작아집니다.
+     1.8382는 상자 너비 ÷ --w, 3.0392는 상자 높이 ÷ --w 비율(아래 width, height 계산과 같은 값). -->
+    <div class="header-pile"
+      style="--w: min(calc((100vw - 2rem) / 1.8382), calc((100svh - 2rem) / 3.0392)); width: calc(var(--w) * 1.8382); height: calc(var(--w) * 3.0392)">
+      <div class="header-pile__slot" style="--x:-0.2008;--y:1.1359">
+        <div class="header-book" style="--rx:60deg;--rz:12deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>11월<br>2026<br>앤 카슨</p>
+            <p>Anne Carson<br>캐나다</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">에로스, 달콤씁쓸한</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.0470;--y:0.9890">
+        <div class="header-book" style="--rx:60deg;--rz:-6deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>10월<br>2014<br>파트릭 모디아노</p>
+            <p>Patrick Modiano<br>프랑스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">어두운 상점들의 거리</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.2170;--y:0.8251">
+        <div class="header-book" style="--rx:63deg;--rz:-19deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>9월<br>2015<br>스베틀라나 알렉시예비치</p>
+            <p>Светлана Алексиевич<br>벨라루스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">전쟁은 여자의 얼굴을 하지 않았다</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.0688;--y:0.6513">
+        <div class="header-book" style="--rx:57deg;--rz:12deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>8월<br>2017<br>가즈오 이시구로</p>
+            <p>Kazuo Ishiguro<br>영국</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">남아 있는 나날</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.2108;--y:0.5029">
+        <div class="header-book" style="--rx:60deg;--rz:-19deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>7월<br>2018<br>올가 토카르추크</p>
+            <p>Olga Tokarczuk<br>폴란드</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">방랑자들</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.3849;--y:0.3966">
+        <div class="header-book" style="--rx:65deg;--rz:5deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>6월<br>2019<br>페터 한트케</p>
+            <p>Peter Handke<br>오스트리아</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">관객모독</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.1063;--y:0.1847">
+        <div class="header-book" style="--rx:65deg;--rz:12deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>5월<br>2020<br>루이즈 글릭</p>
+            <p>Louise Glück<br>미국</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">야생 붓꽃</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:-0.1395;--y:0.0013">
+        <div class="header-book" style="--rx:65deg;--rz:30deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>4월<br>2021<br>압둘라자크 구르나</p>
+            <p>Abdulrazak Gurnah<br>탄자니아</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">낙원</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.3396;--y:-0.1362">
+        <div class="header-book" style="--rx:65deg;--rz:-25deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>3월<br>2022<br>아니 에르노</p>
+            <p>Annie Ernaux<br>프랑스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">집착</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:-0.0145;--y:-0.4153">
+        <div class="header-book" style="--rx:29deg;--rz:-33deg">
+          <div class="header-book__cover">
+            <p>노벨독자상<br>3월<br>2022<br>아니 에르노</p>
+            <p>Annie Ernaux<br>프랑스</p>
+          </div>
+          <div class="header-book__top"></div>
+          <div class="header-book__bottom"></div>
+          <div class="header-book__fore"></div>
+          <p class="header-book__spine">단순한 열정</p>
+        </div>
+      </div>
+      <div class="header-pile__slot" style="--x:0.4105;--y:-0.5153">
         <div class="header-book" style="--rx:59deg;--rz:-29deg">
           <div class="header-book__cover">
             <p>노벨독자상<br>2월<br>2023<br>욘 포세</p>
@@ -24,7 +150,7 @@
           <p class="header-book__spine">아침 그리고 저녁</p>
         </div>
       </div>
-      <div class="header-pile__slot" style="--x:0.0279;--y:0.0964">
+      <div class="header-pile__slot" style="--x:-0.0812;--y:-0.6612">
         <div class="header-book" style="--rx:62deg;--rz:-7deg">
           <div class="header-book__cover">
             <p>노벨독자상<br>2월<br>2023<br>욘 포세</p>
@@ -36,7 +162,7 @@
           <p class="header-book__spine">3부작</p>
         </div>
       </div>
-      <div class="header-pile__slot" style="--x:0.1279;--y:-0.0714">
+      <div class="header-pile__slot" style="--x:-0.0562;--y:-0.9112">
         <div class="header-book" style="--rx:63deg;--rz:-33deg">
           <div class="header-book__cover">
             <p>노벨독자상<br>1월<br>2024<br>한강</p>
@@ -48,7 +174,7 @@
           <p class="header-book__spine">채식주의자</p>
         </div>
       </div>
-      <div class="header-pile__slot" style="--x:0.3314;--y:-0.1393">
+      <div class="header-pile__slot" style="--x:0.3063;--y:-0.9737">
         <div class="header-book" style="--rx:57deg;--rz:18deg">
           <div class="header-book__cover">
             <p>노벨독자상<br>1월<br>2024<br>한강</p>
@@ -60,7 +186,7 @@
           <p class="header-book__spine">소년이 온다</p>
         </div>
       </div>
-      <div class="header-pile__slot" style="--x:0.2636;--y:-0.2750">
+      <div class="header-pile__slot" style="--x:0.3063;--y:-1.1778">
         <div class="header-book" style="--rx:55deg;--rz:27deg">
           <div class="header-book__cover">
             <p>노벨독자상<br>12월<br>2025<br>크러스너호르커이 라슬로</p>
@@ -73,130 +199,7 @@
         </div>
       </div>
     </div>
-    <div class="header-pile" data-pile="month3to6" style="--w: min(280px, calc((100vw - 2rem) / 1.6889))" hidden>
-      <div class="header-pile__slot" style="--x:0.3857;--y:0.3321">
-        <div class="header-book" style="--rx:65deg;--rz:15deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>6월<br>2019<br>페터 한트케</p>
-            <p>Peter Handke<br>오스트리아</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">관객모독</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.1107;--y:0.1750">
-        <div class="header-book" style="--rx:65deg;--rz:7deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>5월<br>2020<br>루이즈 글릭</p>
-            <p>Louise Glück<br>미국</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">야생 붓꽃</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.0571;--y:0.0464">
-        <div class="header-book" style="--rx:65deg;--rz:30deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>4월<br>2021<br>압둘라자크 구르나</p>
-            <p>Abdulrazak Gurnah<br>탄자니아</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">낙원</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.3179;--y:-0.1500">
-        <div class="header-book" style="--rx:65deg;--rz:-25deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>3월<br>2022<br>아니 에르노</p>
-            <p>Annie Ernaux<br>프랑스</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">집착</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.1500;--y:-0.4607">
-        <div class="header-book" style="--rx:40deg;--rz:-33deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>3월<br>2022<br>아니 에르노</p>
-            <p>Annie Ernaux<br>프랑스</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">단순한 열정</p>
-        </div>
-      </div>
-    </div>
-    <div class="header-pile" data-pile="month7to11" style="--w: min(280px, calc((100vw - 2rem) / 1.6889))" hidden>
-      <div class="header-pile__slot" style="--x:-0.2444;--y:0.2861">
-        <div class="header-book" style="--rx:60deg;--rz:12deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>11월<br>2026<br>앤 카슨</p>
-            <p>Anne Carson<br>캐나다</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">에로스, 달콤씁쓸한</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.0306;--y:0.1472">
-        <div class="header-book" style="--rx:60deg;--rz:-6deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>10월<br>2014<br>파트릭 모디아노</p>
-            <p>Patrick Modiano<br>프랑스</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">어두운 상점들의 거리</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.2250;--y:-0.0194">
-        <div class="header-book" style="--rx:63deg;--rz:-19deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>9월<br>2015<br>스베틀라나 알렉시예비치</p>
-            <p>Светлана Алексиевич<br>벨라루스</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">전쟁은 여자의 얼굴을 하지 않았다</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.0306;--y:-0.1861">
-        <div class="header-book" style="--rx:57deg;--rz:12deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>8월<br>2017<br>가즈오 이시구로</p>
-            <p>Kazuo Ishiguro<br>영국</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">남아 있는 나날</p>
-        </div>
-      </div>
-      <div class="header-pile__slot" style="--x:0.1944;--y:-0.3389">
-        <div class="header-book" style="--rx:60deg;--rz:-19deg">
-          <div class="header-book__cover">
-            <p>노벨독자상<br>7월<br>2018<br>올가 토카르추크</p>
-            <p>Olga Tokarczuk<br>폴란드</p>
-          </div>
-          <div class="header-book__top"></div>
-          <div class="header-book__bottom"></div>
-          <div class="header-book__fore"></div>
-          <p class="header-book__spine">방랑자들</p>
-        </div>
-      </div>
-    </div>
+
   </header>
   <main>
     <article class="block">
@@ -440,7 +443,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month12to2" data-colors="#B50007 #1C294A #839095" style="--w: 130; --h: 213; --scale: 2px">
+      <div class="book" data-colors="#B50007 #1C294A #839095"
+        style="--w: 130; --h: 213; --scale: 2px">
         <p class="title">사탄탱고</p>
         <p class="title">Sátántangó</p>
         <p class="info">
@@ -483,7 +487,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month12to2" data-colors="#808145 #D3D49B #734E26" style="--w: 145; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#808145 #D3D49B #734E26"
+        style="--w: 145; --h: 210; --scale: 2px">
         <p class="title">소년이 온다</p>
         <p class="info">
           한강<br>
@@ -523,7 +528,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month12to2" data-colors="#4D74B5 #33397A #4D1922" style="--w: 128; --h: 194; --scale: 2px">
+      <div class="book" data-colors="#4D74B5 #33397A #4D1922"
+        style="--w: 128; --h: 194; --scale: 2px">
         <p class="title">채식주의자</p>
         <p class="info">
           한강<br>
@@ -563,7 +569,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month12to2" data-colors="#869DAB #9BBFD4 #559CE7" style="--w: 127; --h: 196; --scale: 2px">
+      <div class="book" data-colors="#869DAB #9BBFD4 #559CE7"
+        style="--w: 127; --h: 196; --scale: 2px">
         <p class="title">3부작</p>
         <p class="title">Trilogien</p>
         <p class="info">
@@ -607,7 +614,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month12to2" data-colors="#357693 #B2DBE1 #A05E27" style="--w: 128; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#357693 #B2DBE1 #A05E27"
+        style="--w: 128; --h: 188; --scale: 2px">
         <p class="title">아침 그리고 저녁</p>
         <p class="title">Morgon og kveld</p>
         <p class="info">
@@ -647,7 +655,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month3to6" data-colors="#B7938F #C8CECA #D1C2B8" style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#B7938F #C8CECA #D1C2B8"
+        style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">단순한 열정</p>
         <p class="title">Passion simple</p>
         <p class="info">
@@ -688,7 +697,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month3to6" data-colors="#970B86 #1C4A44 #BE2D38" style="--w: 128; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#970B86 #1C4A44 #BE2D38"
+        style="--w: 128; --h: 188; --scale: 2px">
         <p class="title">집착</p>
         <p class="title">L'Occupation</p>
         <p class="info">
@@ -730,7 +740,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month3to6" data-colors="#3B7018 #50254A #6E893E" style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#3B7018 #50254A #6E893E"
+        style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">낙원</p>
         <p class="title">Paradise</p>
         <p class="info">
@@ -773,7 +784,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month3to6" data-colors="#23AC38 #4A1C20 #2DBEB7" style="--w: 137; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#23AC38 #4A1C20 #2DBEB7"
+        style="--w: 137; --h: 210; --scale: 2px">
         <p class="title">야생 붓꽃</p>
         <p class="title">The Wild Iris</p>
         <p class="info">
@@ -816,7 +828,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month3to6" data-colors="#EE4F05 #171215 #F5F4E5" style="--w: 132; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#EE4F05 #171215 #F5F4E5"
+        style="--w: 132; --h: 225; --scale: 2px">
         <p class="title">관객모독</p>
         <p class="title">Publikumsbeschimpfung</p>
         <p class="info">
@@ -859,7 +872,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month7to11" data-colors="#F8A87D #322D2A #B9E9F9" style="--w: 132; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#F8A87D #322D2A #B9E9F9"
+        style="--w: 132; --h: 225; --scale: 2px">
         <p class="title">방랑자들</p>
         <p class="title">Bieguni</p>
         <p class="info">
@@ -902,7 +916,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month7to11" data-colors="#F7E94B #F1A34B #724F3D" style="--w: 127; --h: 188; --scale: 2px">
+      <div class="book" data-colors="#F7E94B #F1A34B #724F3D"
+        style="--w: 127; --h: 188; --scale: 2px">
         <p class="title">남아 있는 나날</p>
         <p class="title">The Remains of the Day</p>
         <p class="info">
@@ -944,7 +959,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month7to11" data-colors="#192929 #4A3E1C #711414" style="--w: 155; --h: 225; --scale: 2px">
+      <div class="book" data-colors="#192929 #4A3E1C #711414"
+        style="--w: 155; --h: 225; --scale: 2px">
         <p class="title">전쟁은 여자의 얼굴을 하지 않았다</p>
         <p class="title">У войны не женское лицо</p>
         <p class="info">
@@ -986,7 +1002,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month7to11" data-colors="#85A8E4 #4361B0 #232E75" style="--w: 140; --h: 210; --scale: 2px">
+      <div class="book" data-colors="#85A8E4 #4361B0 #232E75"
+        style="--w: 140; --h: 210; --scale: 2px">
         <p class="title">어두운 상점들의 거리</p>
         <p class="title">Rue des Boutiques Obscures</p>
         <p class="info">
@@ -1026,7 +1043,8 @@
     <hr>
     <div class="blank"></div>
     <article class="flex-center">
-      <div class="book" data-show-pile="month7to11" data-colors="#846766 #493938 #DCDFDE" style="--w: 125; --h: 205; --scale: 2px">
+      <div class="book" data-colors="#846766 #493938 #DCDFDE"
+        style="--w: 125; --h: 205; --scale: 2px">
         <p class="title">에로스, 달콤씁쓸한</p>
         <p class="title">Eros the Bittersweet</p>
         <p class="info">

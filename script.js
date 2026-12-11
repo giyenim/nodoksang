@@ -55,7 +55,7 @@ if (ball && label) {
 
 // 글자 색 3종(--color-first, --color-second, --color-third)은 책 네모의 data-colors(색 3개, 순서대로)로 정함
 const colorNames = ['--color-first', '--color-second', '--color-third'];
-const books = document.querySelectorAll('[data-show-pile]');
+const books = document.querySelectorAll('[data-colors]');
 
 function applyColors(book) {
   const colors = (book.dataset.colors || '').split(' ');
@@ -69,13 +69,7 @@ if (books.length) {
   applyColors(books[Math.floor(Math.random() * books.length)]);
 }
 
-// 본문의 책 네모를 누르면 data-show-pile과 같은 이름(data-pile)의 헤더 책 더미만 보이게 하고, 그 책의 색으로 바꿈
+// 본문의 책 네모를 누르면 그 책의 색으로 바꿈
 books.forEach((book) => {
-  book.addEventListener('click', () => {
-    const name = book.dataset.showPile;
-    document.querySelectorAll('.header-pile').forEach((pile) => {
-      pile.hidden = pile.dataset.pile !== name;
-    });
-    applyColors(book);
-  });
+  book.addEventListener('click', () => applyColors(book));
 });
